@@ -1,12 +1,12 @@
 <div align="center">
 
-# ⚜️ Scouting Commons
+<h1><img src="https://raw.githubusercontent.com/scouting-commons/.github/main/brand/banners/scouting-commons.png" alt="Scouting Commons"></h1>
 
 **Community-built tools and open data for the Scouting community.**
 
 Built by Scouts, leaders, and volunteers, for everyone in the movement.
 
-[🌐 scoutingcommons.org](https://scoutingcommons.org) · [📰 Scouting411](https://scouting411.org) · [📚 Awesome Scouting](https://github.com/scouting-commons/awesome-scouting) · [🔌 Scouting API](https://scouting-commons.github.io/scouting-api/)
+[🌐 scoutingcommons.org](https://scoutingcommons.org) · [📰 Scouting411](https://scouting411.org) · [📚 Awesome Scouting](https://github.com/scouting-commons/awesome-scouting) · [🔌 Scouting API](https://scouting-api.scoutingcommons.org/)
 
 </div>
 
@@ -29,7 +29,7 @@ Scouting runs on volunteers, and volunteers deserve good tools. Scouting Commons
 | --- | --- |
 | [**awesome-scouting**](https://github.com/scouting-commons/awesome-scouting) | A curated list of open-source software and free resources for Scouting America units and programs: unit management, advancement, Pinewood Derby, trip planning, and more. |
 | [**scouting411**](https://github.com/scouting-commons/scouting411) | The unofficial aggregator for official Scouting America news and resources. National news, program updates, and resources, gathered in one place at [scouting411.org](https://scouting411.org). |
-| [**scouting-api**](https://github.com/scouting-commons/scouting-api) | Unofficial OpenAPI 3.1 descriptions of Scouting America's public APIs, checked against the live APIs every week, with [hosted docs](https://scouting-commons.github.io/scouting-api/) and a generated TypeScript client. |
+| [**scouting-api**](https://github.com/scouting-commons/scouting-api) | Unofficial OpenAPI 3.1 descriptions of Scouting America's public APIs, checked against the live APIs every week, with [hosted docs](https://scouting-api.scoutingcommons.org/) and a generated TypeScript client. |
 
 ## 🤝 Get involved
 
