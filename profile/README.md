@@ -48,6 +48,4 @@ Every contribution counts as a Good Turn. Our [code of conduct](https://github.c
 
 <sub>Scouting Commons is an independent community project and is not affiliated with or endorsed by Scouting America.</sub>
 
-<sub>_Be Prepared. Do a Good Turn Daily._</sub>
-
 </div>
