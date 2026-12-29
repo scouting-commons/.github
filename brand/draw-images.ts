@@ -9,6 +9,7 @@ type Project = {
 	file: string;
 	name: string;
 	tagline: string;
+	logo?: "logo.svg" | "logo-tent.svg";
 	// Printed on the social preview. Without one, only a banner is drawn.
 	description?: string;
 };
@@ -39,6 +40,7 @@ const projects: Project[] = [
 		file: "scouting411",
 		name: "Scouting411",
 		tagline: PROJECT_TAGLINE,
+		logo: "logo-tent.svg",
 		description:
 			"The unofficial aggregator for official Scouting America news and resources",
 	},
@@ -72,7 +74,10 @@ const fonts = await Promise.all([
 	loadFont("National Park", "national-park"),
 	loadFont("Public Sans", "public-sans"),
 ]);
-const logo = toDataUrl(await readFile("logo.svg", "utf8"));
+const logos = {
+	"logo.svg": toDataUrl(await readFile("logo.svg", "utf8")),
+	"logo-tent.svg": toDataUrl(await readFile("logo-tent.svg", "utf8")),
+};
 const contours = toDataUrl(
 	(await readFile("topo.svg", "utf8")).replace(
 		'stroke="#000"',
@@ -94,7 +99,7 @@ function drawBackground() {
 	});
 }
 
-function drawBanner({ name, tagline }: Project) {
+function drawBanner({ name, tagline, logo = "logo.svg" }: Project) {
 	return container({
 		style: {
 			width: "100%",
@@ -111,7 +116,7 @@ function drawBanner({ name, tagline }: Project) {
 		children: [
 			drawBackground(),
 			image({
-				src: logo,
+				src: logos[logo],
 				width: 184,
 				height: 184,
 				style: { position: "relative" },
@@ -141,7 +146,10 @@ function drawBanner({ name, tagline }: Project) {
 	});
 }
 
-function drawSocialPreview({ name, tagline }: Project, description: string) {
+function drawSocialPreview(
+	{ name, tagline, logo = "logo.svg" }: Project,
+	description: string,
+) {
 	return container({
 		style: {
 			width: "100%",
@@ -164,7 +172,7 @@ function drawSocialPreview({ name, tagline }: Project, description: string) {
 					gap: 28,
 				},
 				children: [
-					image({ src: logo, width: 96, height: 96 }),
+					image({ src: logos[logo], width: 96, height: 96 }),
 					text(`${tagline} (unofficial)`, { fontSize: 36, fontWeight: 600 }),
 				],
 			}),

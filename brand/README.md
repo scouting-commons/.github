@@ -4,7 +4,10 @@
 
 ## Logo
 
-[`logo.svg`](logo.svg) is a lit tent between curly braces. Every project uses the same logo. The projects are unofficial, so keep Scouting America's marks, including the fleur-de-lis, out of anything that stands for Scouting Commons.
+- [`logo.svg`](logo.svg), a lit tent between curly braces, is for Scouting Commons itself and its developer projects.
+- [`logo-tent.svg`](logo-tent.svg), the tent alone, is for projects volunteers use, such as Scouting411.
+
+The projects are unofficial, so keep Scouting America's marks, including the fleur-de-lis, out of anything that stands for Scouting Commons.
 
 ## Colors
 
